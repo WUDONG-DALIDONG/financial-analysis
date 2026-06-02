@@ -1,0 +1,743 @@
+Baseline dates: 40 periods from 2025-12-31 to 2016-03-31
+Fetching profit sheet...
+Fetching balance sheet...
+Fetching cash flow sheet...
+AKShare profit rows: 40, balance rows: 40, cashflow rows: 40
+
+======================================================================
+Mapped fields with existing AKShare columns: 226 / 227
+Mapped fields with MISSING columns: 1
+  Missing columns (will be treated as unmapped):
+    [现金流量表] 信用减值损失 -> cashflow.CREDIT_IMPAIRMENT_INCOME
+
+======================================================================
+VALUE COMPARISON SUMMARY
+======================================================================
+Total mapped fields validated:       226
+Total values compared (cells):       5917
+Total values matched (<=1e-6):       5452
+Match rate:                          92.14%
+
+Breakdown:
+  Fully matched fields:     84
+  Partially matched fields: 105
+  Zero-matched fields:      5
+  No comparable data:       32
+
+--- Fully matched fields (84) ---
+  [利润表] 已赚保费 -> EARNED_PREMIUM
+  [利润表] 手续费及佣金收入 -> FEE_COMMISSION_INCOME
+  [利润表] 利息支出 -> INTEREST_EXPENSE
+  [利润表] 手续费及佣金支出 -> FEE_COMMISSION_EXPENSE
+  [利润表] 退保金 -> SURRENDER_VALUE
+  [利润表] 赔付支出净额 -> NET_COMPENSATE_EXPENSE
+  [利润表] 提取保险合同准备金净额 -> NET_CONTRACT_RESERVE
+  [利润表] 保单红利支出 -> POLICY_BONUS_EXPENSE
+  [利润表] 分保费用 -> REINSURE_EXPENSE
+  [利润表] 资产减值损失 -> ASSET_IMPAIRMENT_LOSS
+  [利润表] 营业总成本其他项目 -> TOC_OTHER
+  [利润表] 净敞口套期收益 -> NET_EXPOSURE_INCOME
+  [利润表] 汇兑收益 -> EXCHANGE_INCOME
+  [利润表] 营业利润平衡项目 -> OPERATE_PROFIT_BALANCE
+  [利润表] 非流动资产处置利得 -> NONCURRENT_DISPOSAL_INCOME
+  [利润表] 非流动资产处置净损失 -> NONCURRENT_DISPOSAL_LOSS
+  [利润表] 影响利润总额的其他项目 -> EFFECT_TP_OTHER
+  [利润表] 利润总额平衡项目 -> TOTAL_PROFIT_BALANCE
+  [利润表] 归属于少数股东的其他综合收益 -> MINORITY_OCI
+  [利润表] 以摊余成本计量的金融资产终止确认收益 -> ACF_END_INCOME
+  [资产负债表] 货币资金 -> MONETARYFUNDS
+  [资产负债表] 应收票据 -> NOTE_RECE
+  [资产负债表] 预付款项 -> PREPAYMENT
+  [资产负债表] 其中:应收利息 -> INTEREST_RECE
+  [资产负债表] 其中:应收股利 -> DIVIDEND_RECE
+  [资产负债表] 其中:其他应收款 -> OTHER_RECE
+  [资产负债表] 存货 -> INVENTORY
+  [资产负债表] 其他流动资产 -> OTHER_CURRENT_ASSET
+  [资产负债表] 长期股权投资 -> LONG_EQUITY_INVEST
+  [资产负债表] 生产性生物资产 -> PRODUCTIVE_BIOLOGY_ASSET
+  [资产负债表] 使用权资产 -> USERIGHT_ASSET
+  [资产负债表] 开发支出 -> DEVELOP_EXPENSE
+  [资产负债表] 商誉 -> GOODWILL
+  [资产负债表] 长期待摊费用 -> LONG_PREPAID_EXPENSE
+  [资产负债表] 短期借款 -> SHORT_LOAN
+  [资产负债表] 应付票据 -> NOTE_PAYABLE
+  [资产负债表] 预收款项 -> ADVANCE_RECEIVABLES
+  [资产负债表] 应付职工薪酬 -> STAFF_SALARY_PAYABLE
+  [资产负债表] 应交税费 -> TAX_PAYABLE
+  [资产负债表] 其他应付款合计 -> TOTAL_OTHER_PAYABLE
+  [资产负债表] 其中:应付利息 -> INTEREST_PAYABLE
+  [资产负债表] 其中:应付股利 -> DIVIDEND_PAYABLE
+  [资产负债表] 其中:其他应付款 -> OTHER_PAYABLE
+  [资产负债表] 其他流动负债 -> OTHER_CURRENT_LIAB
+  [资产负债表] 长期借款 -> LONG_LOAN
+  [资产负债表] 应付债券 -> BOND_PAYABLE
+  [资产负债表] 租赁负债 -> LEASE_LIAB
+  [资产负债表] 长期应付职工薪酬 -> LONG_STAFFSALARY_PAYABLE
+  [资产负债表] 专项应付款 -> SPECIAL_PAYABLE
+  [资产负债表] 预计负债 -> PREDICT_LIAB
+  [资产负债表] 递延收益 -> DEFER_INCOME
+  [资产负债表] 其他非流动负债 -> OTHER_NONCURRENT_LIAB
+  [资产负债表] 实收资本(股本) -> SHARE_CAPITAL
+  [资产负债表] 库存股 -> TREASURY_SHARES
+  [资产负债表] 其他综合收益 -> OTHER_COMPRE_INCOME
+  [现金流量表] 收到的税费返还 -> RECEIVE_TAX_REFUND
+  [现金流量表] 经营活动现金流入其他项目 -> OPERATE_INFLOW_OTHER
+  [现金流量表] 经营活动现金流入平衡项目 -> OPERATE_INFLOW_BALANCE
+  [现金流量表] 经营活动现金流出其他项目 -> OPERATE_OUTFLOW_OTHER
+  [现金流量表] 经营活动现金流出平衡项目 -> OPERATE_OUTFLOW_BALANCE
+  [现金流量表] 经营活动现金流量净额平衡项目 -> OPERATE_NETCASH_BALANCE
+  [现金流量表] 收回投资收到的现金 -> WITHDRAW_INVEST
+  [现金流量表] 取得投资收益收到的现金 -> RECEIVE_INVEST_INCOME
+  [现金流量表] 收到其他与投资活动有关的现金 -> RECEIVE_OTHER_INVEST
+  [现金流量表] 投资活动现金流入其他项目 -> INVEST_INFLOW_OTHER
+  [现金流量表] 投资活动现金流入平衡项目 -> INVEST_INFLOW_BALANCE
+  [现金流量表] 投资支付的现金 -> INVEST_PAY_CASH
+  [现金流量表] 质押贷款净增加额 -> PLEDGE_LOAN_ADD
+  [现金流量表] 支付其他与投资活动有关的现金 -> PAY_OTHER_INVEST
+  [现金流量表] 投资活动现金流出其他项目 -> INVEST_OUTFLOW_OTHER
+  [现金流量表] 投资活动现金流出平衡项目 -> INVEST_OUTFLOW_BALANCE
+  [现金流量表] 投资活动产生的现金流量净额平衡项目 -> INVEST_NETCASH_BALANCE
+  [现金流量表] 吸收投资收到的现金 -> ACCEPT_INVEST_CASH
+  [现金流量表] 其中:子公司吸收少数股东投资收到的现金 -> SUBSIDIARY_ACCEPT_INVEST
+  [现金流量表] 收到其他与筹资活动有关的现金 -> RECEIVE_OTHER_FINANCE
+  [现金流量表] 筹资活动现金流入平衡项目 -> FINANCE_INFLOW_BALANCE
+  [现金流量表] 子公司支付给少数股东的股利、利润 -> SUBSIDIARY_PAY_DIVIDEND
+  [现金流量表] 筹资活动现金流出其他项目 -> FINANCE_OUTFLOW_OTHER
+  [现金流量表] 筹资活动现金流出平衡项目 -> FINANCE_OUTFLOW_BALANCE
+  [现金流量表] 筹资活动产生的现金流量净额平衡项目 -> FINANCE_NETCASH_BALANCE
+  [现金流量表] 现金及现金等价物净增加额平衡项目 -> CCE_ADD_BALANCE
+  [现金流量表] 期末现金及现金等价物余额平衡项目 -> END_CCE_BALANCE
+  [现金流量表] 其他 -> OTHER
+  [现金流量表] 经营活动现金流量净额其他项目 -> OPERATE_NETCASH_OTHERNOTE
+
+--- Partially matched fields (105) ---
+  [利润表] 一、营业总收入 -> TOTAL_OPERATE_INCOME  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+243.31217676  AKShare=+244.55949081  diff=1.24731405
+      2024-12-31: Excel=+1049.24353752  AKShare=+1056.45183758  diff=7.20830006
+      2024-09-30: Excel=+754.19359763  AKShare=+758.49412675  diff=4.30052912
+  [利润表] 营业收入 -> OPERATE_INCOME  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+243.17552475  AKShare=+244.42283880  diff=1.24731405
+      2024-12-31: Excel=+1048.62884270  AKShare=+1055.83714276  diff=7.20830006
+      2024-09-30: Excel=+753.83596388  AKShare=+758.13649300  diff=4.30052912
+  [利润表] 二、营业总成本 -> TOTAL_OPERATE_COST  (33/40 matched)
+      mismatch dates: 2018-06-30, 2018-09-30, 2018-12-31, 2019-03-31, 2024-09-30...
+      2025-03-31: Excel=+223.92829270  AKShare=+225.05211590  diff=1.12382320
+      2024-12-31: Excel=+945.82870215  AKShare=+952.00205547  diff=6.17335332
+      2024-09-30: Excel=+686.92492721  AKShare=+690.63285855  diff=3.70793134
+  [利润表] 营业成本 -> OPERATE_COST  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+208.43321144  AKShare=+209.20592575  diff=0.77271432
+      2024-12-31: Excel=+867.15063209  AKShare=+871.79185848  diff=4.64122639
+      2024-09-30: Excel=+630.74959020  AKShare=+633.25231969  diff=2.50272949
+  [利润表] 研发费用 -> RESEARCH_EXPENSE  (27/34 matched)
+      mismatch dates: 2017-09-30, 2017-12-31, 2018-03-31, 2018-06-30, 2024-09-30...
+      2025-03-31: Excel=+1.42343765  AKShare=+1.53238586  diff=0.10894821
+      2024-12-31: Excel=+6.74681875  AKShare=+7.21042346  diff=0.46360471
+      2024-09-30: Excel=+4.62547002  AKShare=+4.92948580  diff=0.30401578
+  [利润表] 营业税金及附加 -> OPERATE_TAX_ADD  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+0.30070230  AKShare=+0.31046677  diff=0.00976447
+      2024-12-31: Excel=+1.62308259  AKShare=+1.68130568  diff=0.05822309
+      2024-09-30: Excel=+1.02625060  AKShare=+1.06172178  diff=0.03547119
+  [利润表] 销售费用 -> SALE_EXPENSE  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+2.18576832  AKShare=+2.23089911  diff=0.04513079
+      2024-12-31: Excel=+9.18089834  AKShare=+9.43149515  diff=0.25059681
+      2024-09-30: Excel=+6.56587219  AKShare=+6.73443757  diff=0.16856537
+  [利润表] 管理费用 -> MANAGE_EXPENSE  (33/40 matched)
+      mismatch dates: 2017-09-30, 2017-12-31, 2018-03-31, 2018-06-30, 2024-09-30...
+      2025-03-31: Excel=+9.68398701  AKShare=+9.86150259  diff=0.17751558
+      2024-12-31: Excel=+50.77650630  AKShare=+51.48912465  diff=0.71261835
+      2024-09-30: Excel=+36.51387620  AKShare=+37.18307469  diff=0.66919849
+  [利润表] 财务费用 -> FINANCE_EXPENSE  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+1.89958111  AKShare=+1.90933095  diff=0.00974983
+      2024-12-31: Excel=+10.34818134  AKShare=+10.39526530  diff=0.04708397
+      2024-09-30: Excel=+7.44302862  AKShare=+7.47097965  diff=0.02795103
+  [利润表] 利息费用 -> FE_INTEREST_EXPENSE  (26/34 matched)
+      mismatch dates: 2017-09-30, 2017-12-31, 2018-03-31, 2018-06-30, 2024-06-30...
+      2025-03-31: Excel=+2.16864249  AKShare=+2.18242878  diff=0.01378629
+      2024-12-31: Excel=+11.16119261  AKShare=+11.22851212  diff=0.06731951
+      2024-09-30: Excel=+8.69288029  AKShare=+8.74253499  diff=0.04965470
+  [利润表] 公允价值变动收益 -> FAIRVALUE_CHANGE_INCOME  (38/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31
+      2024-12-31: Excel=-2.59447775  AKShare=-2.30461228  diff=0.28986547
+      2024-09-30: Excel=-2.36039780  AKShare=-2.33360511  diff=0.02679269
+  [利润表] 投资收益 -> INVEST_INCOME  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=-0.01761958  AKShare=-0.01750809  diff=0.00011148
+      2024-12-31: Excel=-0.49743055  AKShare=-0.51027229  diff=0.01284174
+      2024-09-30: Excel=+1.15147125  AKShare=+1.15381517  diff=0.00234392
+  [利润表] 对联营企业和合营企业的投资收益 -> INVEST_JOINT_INCOME  (38/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31
+      2024-12-31: Excel=-1.42367941  AKShare=-1.43730983  diff=0.01363042
+      2024-09-30: Excel=-0.71873643  AKShare=-0.71718120  diff=0.00155523
+  [利润表] 资产处置收益 -> ASSET_DISPOSAL_INCOME  (30/37 matched)
+      mismatch dates: 2016-12-31, 2017-03-31, 2017-06-30, 2017-09-30, 2024-09-30...
+      2025-03-31: Excel=-0.01811503  AKShare=-0.01772132  diff=0.00039371
+      2024-12-31: Excel=-0.34589970  AKShare=-0.34600353  diff=0.00010382
+      2024-09-30: Excel=-0.00868310  AKShare=-0.00878693  diff=0.00010382
+  [利润表] 其他收益 -> OTHER_INCOME  (30/36 matched)
+      mismatch dates: 2017-03-31, 2017-06-30, 2017-09-30, 2024-09-30, 2024-12-31...
+      2025-03-31: Excel=+0.61323922  AKShare=+0.62259968  diff=0.00936046
+      2024-12-31: Excel=+2.54938317  AKShare=+2.59880999  diff=0.04942682
+      2024-09-30: Excel=+1.65220845  AKShare=+1.68908586  diff=0.03687741
+  [利润表] 四、营业利润 -> OPERATE_PROFIT  (33/40 matched)
+      mismatch dates: 2016-12-31, 2017-03-31, 2017-06-30, 2017-09-30, 2024-09-30...
+      2025-03-31: Excel=+21.10536721  AKShare=+21.20549997  diff=0.10013276
+      2024-12-31: Excel=+99.59779414  AKShare=+100.42454405  diff=0.82674991
+      2024-09-30: Excel=+67.74447011  AKShare=+68.12229911  diff=0.37782899
+  [利润表] 营业外收入 -> NONBUSINESS_INCOME  (33/40 matched)
+      mismatch dates: 2016-12-31, 2017-03-31, 2017-06-30, 2017-09-30, 2024-09-30...
+      2025-03-31: Excel=+0.03948708  AKShare=+0.03972103  diff=0.00023396
+      2024-12-31: Excel=+0.28055296  AKShare=+0.28265832  diff=0.00210536
+      2024-09-30: Excel=+0.25993743  AKShare=+0.26203019  diff=0.00209276
+  [利润表] 营业外支出 -> NONBUSINESS_EXPENSE  (33/40 matched)
+      mismatch dates: 2016-12-31, 2017-03-31, 2017-06-30, 2017-09-30, 2024-09-30...
+      2025-03-31: Excel=+0.16469132  AKShare=+0.16522894  diff=0.00053762
+      2024-12-31: Excel=+4.15551834  AKShare=+4.16394929  diff=0.00843095
+      2024-09-30: Excel=+1.10234468  AKShare=+1.11042782  diff=0.00808313
+  [利润表] 五、利润总额 -> TOTAL_PROFIT  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+20.98016297  AKShare=+21.07999206  diff=0.09982909
+      2024-12-31: Excel=+95.72282876  AKShare=+96.54325308  diff=0.82042432
+      2024-09-30: Excel=+66.90206286  AKShare=+67.27390148  diff=0.37183862
+  [利润表] 所得税 -> INCOME_TAX  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+0.23785890  AKShare=+0.21265655  diff=0.02520235
+      2024-12-31: Excel=-0.38744365  AKShare=-0.29212458  diff=0.09531907
+      2024-09-30: Excel=+0.54231257  AKShare=+0.56056029  diff=0.01824772
+  [利润表] 六、净利润 -> NETPROFIT  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+20.74230407  AKShare=+20.86733551  diff=0.12503144
+      2024-12-31: Excel=+96.11027241  AKShare=+96.83537766  diff=0.72510525
+      2024-09-30: Excel=+66.35975029  AKShare=+66.71334118  diff=0.35359090
+  [利润表] 持续经营净利润 -> CONTINUED_NETPROFIT  (27/37 matched)
+      mismatch dates: 2016-12-31, 2017-03-31, 2017-06-30, 2017-09-30, 2022-06-30...
+      2025-03-31: Excel=+20.74230407  AKShare=+20.86733551  diff=0.12503144
+      2024-12-31: Excel=+96.11027241  AKShare=+96.83537766  diff=0.72510525
+      2024-09-30: Excel=+66.35975029  AKShare=+66.71334118  diff=0.35359090
+  [利润表] 终止经营净利润 -> DISCONTINUED_NETPROFIT  (9/12 matched)
+      mismatch dates: 2022-06-30, 2022-09-30, 2022-12-31
+      2022-12-31: Excel=+0.00000000  AKShare=-0.06536031  diff=0.06536031
+      2022-09-30: Excel=+0.00000000  AKShare=+0.00905483  diff=0.00905483
+      2022-06-30: Excel=+0.00000000  AKShare=+0.05286615  diff=0.05286615
+  [利润表] 归属于母公司股东的净利润 -> PARENT_NETPROFIT  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+20.01405644  AKShare=+20.13234686  diff=0.11829042
+      2024-12-31: Excel=+92.30418857  AKShare=+92.79937440  diff=0.49518584
+      2024-09-30: Excel=+64.08382568  AKShare=+64.32470582  diff=0.24088014
+  [利润表] 少数股东损益 -> MINORITY_INTEREST  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+0.72824763  AKShare=+0.73498864  diff=0.00674102
+      2024-12-31: Excel=+3.80608384  AKShare=+4.03600325  diff=0.22991941
+      2024-09-30: Excel=+2.27592461  AKShare=+2.38863536  diff=0.11271076
+  [利润表] 其他综合收益 -> OTHER_COMPRE_INCOME  (39/40 matched)
+      mismatch dates: 2020-12-31
+      2020-12-31: Excel=+0.52110867  AKShare=-1.87547339  diff=2.39658206
+  [利润表] 归属于母公司股东的其他综合收益 -> PARENT_OCI  (39/40 matched)
+      mismatch dates: 2020-12-31
+      2020-12-31: Excel=+0.52110867  AKShare=-1.87547339  diff=2.39658206
+  [利润表] 综合收益总额 -> TOTAL_COMPRE_INCOME  (36/40 matched)
+      mismatch dates: 2020-12-31, 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+20.74266322  AKShare=+20.86769466  diff=0.12503144
+      2024-12-31: Excel=+96.11665050  AKShare=+96.84175575  diff=0.72510525
+      2024-09-30: Excel=+66.36165892  AKShare=+66.71524982  diff=0.35359090
+  [利润表] 归属于母公司所有者的综合收益总额 -> PARENT_TCI  (36/40 matched)
+      mismatch dates: 2020-12-31, 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+20.01442543  AKShare=+20.13271585  diff=0.11829042
+      2024-12-31: Excel=+92.31049795  AKShare=+92.80568379  diff=0.49518584
+      2024-09-30: Excel=+64.08574346  AKShare=+64.32662360  diff=0.24088014
+  [利润表] 归属于少数股东的综合收益总额 -> MINORITY_TCI  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+0.72823779  AKShare=+0.73497881  diff=0.00674102
+      2024-12-31: Excel=+3.80615254  AKShare=+4.03607195  diff=0.22991941
+      2024-09-30: Excel=+2.27591547  AKShare=+2.38862622  diff=0.11271076
+  [资产负债表] 应收账款 -> ACCOUNTS_RECE  (39/40 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+9.96560645  AKShare=+9.96524441  diff=0.00036204
+  [资产负债表] 应收票据及应收账款 -> NOTE_ACCOUNTS_RECE  (39/40 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+10.07228180  AKShare=+10.07191976  diff=0.00036204
+  [资产负债表] 其他应收款合计 -> TOTAL_OTHER_RECE  (39/40 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+13.68927951  AKShare=+13.68380751  diff=0.00547200
+  [资产负债表] 合同资产 -> CONTRACT_ASSET  (23/24 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+3.31222150  AKShare=+3.31497145  diff=0.00274995
+  [资产负债表] 流动资产合计 -> TOTAL_CURRENT_ASSETS  (39/40 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+367.51595599  AKShare=+367.51287190  diff=0.00308409
+  [资产负债表] 固定资产 -> FIXED_ASSET  (39/40 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+349.17544866  AKShare=+350.88115118  diff=1.70570252
+  [资产负债表] 在建工程 -> CIP  (39/40 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+24.83373001  AKShare=+24.93014499  diff=0.09641498
+  [资产负债表] 无形资产 -> INTANGIBLE_ASSET  (39/40 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+14.76378519  AKShare=+14.60620480  diff=0.15758040
+  [资产负债表] 递延所得税资产 -> DEFER_TAX_ASSET  (39/40 matched)
+      mismatch dates: 2022-12-31
+      2022-12-31: Excel=+0.58403834  AKShare=+0.61320547  diff=0.02916714
+  [资产负债表] 其他非流动资产 -> OTHER_NONCURRENT_ASSET  (39/40 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+2.80298392  AKShare=+2.79960892  diff=0.00337500
+  [资产负债表] 非流动资产合计 -> TOTAL_NONCURRENT_ASSETS  (38/40 matched)
+      mismatch dates: 2022-12-31, 2024-12-31
+      2024-12-31: Excel=+581.65376841  AKShare=+583.31081807  diff=1.65704966
+      2022-12-31: Excel=+614.90741750  AKShare=+614.93658464  diff=0.02916714
+  [资产负债表] 资产总计 -> TOTAL_ASSETS  (38/40 matched)
+      mismatch dates: 2022-12-31, 2024-12-31
+      2024-12-31: Excel=+949.16972439  AKShare=+950.82368997  diff=1.65396557
+      2022-12-31: Excel=+980.84496888  AKShare=+980.87413602  diff=0.02916714
+  [资产负债表] 应付账款 -> ACCOUNTS_PAYABLE  (37/38 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+88.62799887  AKShare=+88.61707700  diff=0.01092187
+  [资产负债表] 应付票据及应付账款 -> NOTE_ACCOUNTS_PAYABLE  (39/40 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+93.09680923  AKShare=+93.08588736  diff=0.01092187
+  [资产负债表] 合同负债 -> CONTRACT_LIAB  (23/24 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+4.09579984  AKShare=+4.10887091  diff=0.01307106
+  [资产负债表] 流动负债合计 -> TOTAL_CURRENT_LIAB  (39/40 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+297.26604616  AKShare=+297.25473535  diff=0.01131081
+  [资产负债表] 长期应付款 -> LONG_PAYABLE  (14/32 matched)
+      mismatch dates: 2016-03-31, 2016-06-30, 2016-09-30, 2016-12-31, 2017-03-31...
+      2025-09-30: Excel=+0.00000000  AKShare=+10.68028506  diff=10.68028506
+      2025-03-31: Excel=+0.00000000  AKShare=+10.77462521  diff=10.77462521
+      2024-12-31: Excel=+10.76244041  AKShare=+10.75647699  diff=0.00596342
+  [资产负债表] 递延所得税负债 -> DEFER_TAX_LIAB  (37/39 matched)
+      mismatch dates: 2022-12-31, 2024-12-31
+      2024-12-31: Excel=+3.23098634  AKShare=+3.23044310  diff=0.00054323
+      2022-12-31: Excel=+6.39980793  AKShare=+6.42897507  diff=0.02916714
+  [资产负债表] 非流动负债合计 -> TOTAL_NONCURRENT_LIAB  (38/40 matched)
+      mismatch dates: 2022-12-31, 2024-12-31
+      2024-12-31: Excel=+209.33037471  AKShare=+209.32386806  diff=0.00650665
+      2022-12-31: Excel=+302.18580984  AKShare=+302.21497697  diff=0.02916714
+  [资产负债表] 负债合计 -> TOTAL_LIABILITIES  (38/40 matched)
+      mismatch dates: 2022-12-31, 2024-12-31
+      2024-12-31: Excel=+506.59642088  AKShare=+506.57860342  diff=0.01781746
+      2022-12-31: Excel=+551.69315749  AKShare=+551.72232462  diff=0.02916714
+  [资产负债表] 资本公积金 -> CAPITAL_RESERVE  (39/40 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+105.56489022  AKShare=+105.25955781  diff=0.30533241
+  [资产负债表] 盈余公积 -> SURPLUS_RESERVE  (39/40 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+35.05753946  AKShare=+35.06611793  diff=0.00857847
+  [资产负债表] 未分配利润 -> UNASSIGN_RPOFIT  (39/40 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+200.91575099  AKShare=+202.88428282  diff=1.96853184
+  [资产负债表] 少数股东权益 -> MINORITY_EQUITY  (39/40 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+32.86127605  AKShare=+32.86128118  diff=0.00000513
+  [资产负债表] 股东权益合计 -> TOTAL_EQUITY  (39/40 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+442.57330352  AKShare=+444.24508655  diff=1.67178303
+  [资产负债表] 归属于母公司股东权益合计 -> TOTAL_PARENT_EQUITY  (39/40 matched)
+      mismatch dates: 2024-12-31
+      2024-12-31: Excel=+409.71202747  AKShare=+411.38380537  diff=1.67177790
+  [资产负债表] 负债和股东权益合计 -> TOTAL_LIAB_EQUITY  (38/40 matched)
+      mismatch dates: 2022-12-31, 2024-12-31
+      2024-12-31: Excel=+949.16972439  AKShare=+950.82368997  diff=1.65396557
+      2022-12-31: Excel=+980.84496888  AKShare=+980.87413602  diff=0.02916714
+  [现金流量表] 销售商品、提供劳务收到的现金 -> SALES_SERVICES  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+238.23213944  AKShare=+239.50776732  diff=1.27562788
+      2024-12-31: Excel=+1025.51293464  AKShare=+1032.13521360  diff=6.62227896
+      2024-09-30: Excel=+737.15216546  AKShare=+740.81657715  diff=3.66441169
+  [现金流量表] 收到其他与经营活动有关的现金 -> RECEIVE_OTHER_OPERATE  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+1.11105823  AKShare=+1.36170612  diff=0.25064789
+      2024-12-31: Excel=+36.11399471  AKShare=+36.39497332  diff=0.28097861
+      2024-09-30: Excel=+15.26270056  AKShare=+15.50892548  diff=0.24622492
+  [现金流量表] 经营活动现金流入小计 -> TOTAL_OPERATE_INFLOW  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+239.57569153  AKShare=+241.10196730  diff=1.52627577
+      2024-12-31: Excel=+1062.85947222  AKShare=+1069.76272979  diff=6.90325757
+      2024-09-30: Excel=+753.34881396  AKShare=+757.25945057  diff=3.91063662
+  [现金流量表] 购买商品、接受劳务支付的现金 -> BUY_SERVICES  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+177.68809574  AKShare=+179.44171696  diff=1.75362122
+      2024-12-31: Excel=+750.37752429  AKShare=+753.95491580  diff=3.57739151
+      2024-09-30: Excel=+550.38037482  AKShare=+554.00615326  diff=3.62577845
+  [现金流量表] 支付给职工以及为职工支付的现金 -> PAY_STAFF_CASH  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+18.73552452  AKShare=+19.12760843  diff=0.39208391
+      2024-12-31: Excel=+72.10747632  AKShare=+73.89534144  diff=1.78786511
+      2024-09-30: Excel=+55.38035670  AKShare=+56.74789060  diff=1.36753390
+  [现金流量表] 支付的各项税费 -> PAY_ALL_TAX  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+0.83643881  AKShare=+0.96484234  diff=0.12840353
+      2024-12-31: Excel=+4.67005280  AKShare=+5.15571851  diff=0.48566570
+      2024-09-30: Excel=+3.32807242  AKShare=+3.70905352  diff=0.38098110
+  [现金流量表] 支付其他与经营活动有关的现金 -> PAY_OTHER_OPERATE  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+4.12204853  AKShare=+4.74066601  diff=0.61861748
+      2024-12-31: Excel=+38.25624162  AKShare=+39.10110001  diff=0.84485839
+      2024-09-30: Excel=+14.93188857  AKShare=+15.63259118  diff=0.70070261
+  [现金流量表] 经营活动现金流出小计 -> TOTAL_OPERATE_OUTFLOW  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+201.38458907  AKShare=+204.27731522  diff=2.89272615
+      2024-12-31: Excel=+866.99823843  AKShare=+873.69401914  diff=6.69578071
+      2024-09-30: Excel=+625.44853310  AKShare=+631.52352917  diff=6.07499606
+  [现金流量表] 经营活动产生的现金流量净额 -> NETCASH_OPERATE  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+38.19110246  AKShare=+36.82465208  diff=1.36645038
+      2024-12-31: Excel=+195.86123379  AKShare=+196.06871065  diff=0.20747685
+      2024-09-30: Excel=+127.90028085  AKShare=+125.73592141  diff=2.16435945
+  [现金流量表] 处置固定资产、无形资产和其他长期资产收回的现金净额 -> DISPOSAL_LONG_ASSET  (38/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31
+      2024-12-31: Excel=+35.66179169  AKShare=+35.66699704  diff=0.00520535
+      2024-09-30: Excel=+26.25182411  AKShare=+26.25707701  diff=0.00525291
+  [现金流量表] 处置子公司及其他营业单位收到的现金净额 -> DISPOSAL_SUBSIDIARY_OTHER  (25/26 matched)
+      mismatch dates: 2017-06-30
+      2017-06-30: Excel=+0.00000000  AKShare=+0.01317538  diff=0.01317538
+  [现金流量表] 投资活动现金流入小计 -> TOTAL_INVEST_INFLOW  (38/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31
+      2024-12-31: Excel=+63.88079670  AKShare=+63.88600205  diff=0.00520535
+      2024-09-30: Excel=+50.49794290  AKShare=+50.50319581  diff=0.00525291
+  [现金流量表] 购建固定资产、无形资产和其他长期资产支付的现金 -> CONSTRUCT_LONG_ASSET  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+23.90796229  AKShare=+23.82022780  diff=0.08773449
+      2024-12-31: Excel=+91.35258924  AKShare=+91.67562601  diff=0.32303677
+      2024-09-30: Excel=+65.70218442  AKShare=+64.89312118  diff=0.80906324
+  [现金流量表] 取得子公司及其他营业单位支付的现金净额 -> OBTAIN_SUBSIDIARY_OTHER  (34/35 matched)
+      mismatch dates: 2025-03-31
+      2025-03-31: Excel=+0.00000000  AKShare=+0.03747565  diff=0.03747565
+  [现金流量表] 投资活动现金流出小计 -> TOTAL_INVEST_OUTFLOW  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+47.45272414  AKShare=+47.40246530  diff=0.05025884
+      2024-12-31: Excel=+139.34282871  AKShare=+139.66586548  diff=0.32303677
+      2024-09-30: Excel=+107.96453394  AKShare=+107.15547071  diff=0.80906324
+  [现金流量表] 投资活动产生的现金流量净额 -> NETCASH_INVEST  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=-22.57980128  AKShare=-22.52954244  diff=0.05025884
+      2024-12-31: Excel=-75.46203201  AKShare=-75.77986343  diff=0.31783142
+      2024-09-30: Excel=-57.46659104  AKShare=-56.65227490  diff=0.81431614
+  [现金流量表] 取得借款收到的现金 -> RECEIVE_LOAN_CASH  (32/36 matched)
+      mismatch dates: 2019-12-31, 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+6.10997601  AKShare=+6.30997601  diff=0.20000000
+      2024-12-31: Excel=+99.50801875  AKShare=+101.01801875  diff=1.51000000
+      2024-09-30: Excel=+99.26171226  AKShare=+100.31769044  diff=1.05597818
+  [现金流量表] 发行债券收到的现金 -> ISSUE_BOND  (8/9 matched)
+      mismatch dates: 2019-12-31
+      2019-12-31: Excel=+0.00000000  AKShare=+5.00000000  diff=5.00000000
+  [现金流量表] 筹资活动现金流入小计 -> TOTAL_FINANCE_INFLOW  (36/39 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+6.20296113  AKShare=+6.40296113  diff=0.20000000
+      2024-12-31: Excel=+104.51331112  AKShare=+106.02331112  diff=1.51000000
+      2024-09-30: Excel=+103.96864480  AKShare=+105.02462298  diff=1.05597818
+  [现金流量表] 偿还债务支付的现金 -> PAY_DEBT_CASH  (36/39 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+14.93566766  AKShare=+15.64266766  diff=0.70700000
+      2024-12-31: Excel=+169.43234660  AKShare=+171.20934660  diff=1.77700000
+      2024-09-30: Excel=+142.60305636  AKShare=+144.37805636  diff=1.77500000
+  [现金流量表] 分配股利、利润或偿付利息支付的现金 -> ASSIGN_DIVIDEND_PORFIT  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+2.34104550  AKShare=+2.34838024  diff=0.00733474
+      2024-12-31: Excel=+24.76550952  AKShare=+24.83080295  diff=0.06529343
+      2024-09-30: Excel=+13.43969004  AKShare=+13.48745408  diff=0.04776404
+  [现金流量表] 支付其他与筹资活动有关的现金 -> PAY_OTHER_FINANCE  (35/37 matched)
+      mismatch dates: 2024-09-30, 2024-12-31
+      2024-12-31: Excel=+14.09304080  AKShare=+14.07805148  diff=0.01498932
+      2024-09-30: Excel=+9.02001637  AKShare=+9.04055423  diff=0.02053786
+  [现金流量表] 筹资活动现金流出小计 -> TOTAL_FINANCE_OUTFLOW  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+19.51911975  AKShare=+20.23345450  diff=0.71433474
+      2024-12-31: Excel=+208.29089692  AKShare=+210.11820104  diff=1.82730411
+      2024-09-30: Excel=+165.06276277  AKShare=+166.90606467  diff=1.84330190
+  [现金流量表] 筹资活动产生的现金流量净额 -> NETCASH_FINANCE  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=-13.31615862  AKShare=-13.83049337  diff=0.51433474
+      2024-12-31: Excel=-103.77758580  AKShare=-104.09488991  diff=0.31730411
+      2024-09-30: Excel=-61.09411797  AKShare=-61.88144170  diff=0.78732372
+  [现金流量表] 汇率变动对现金及现金等价物的影响 -> RATE_CHANGE_EFFECT  (38/40 matched)
+      mismatch dates: 2024-09-30, 2025-03-31
+      2025-03-31: Excel=-0.01358598  AKShare=-0.01293738  diff=0.00064861
+      2024-09-30: Excel=+0.00133025  AKShare=+0.00287995  diff=0.00154970
+  [现金流量表] 现金及现金等价物净增加额 -> CCE_ADD  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+2.28155657  AKShare=+0.45167889  diff=1.82987768
+      2024-12-31: Excel=+16.62101729  AKShare=+16.19335861  diff=0.42765868
+      2024-09-30: Excel=+9.34090209  AKShare=+7.20508476  diff=2.13581732
+  [现金流量表] 期初现金及现金等价物余额 -> BEGIN_CCE  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+77.86243114  AKShare=+80.91648520  diff=3.05405406
+      2024-12-31: Excel=+61.24141385  AKShare=+64.72278709  diff=3.48137324
+      2024-09-30: Excel=+61.24141385  AKShare=+64.72278709  diff=3.48137324
+  [现金流量表] 期末现金及现金等价物余额 -> END_CCE  (37/40 matched)
+      mismatch dates: 2024-09-30, 2024-12-31, 2025-03-31
+      2025-03-31: Excel=+80.14398771  AKShare=+81.36816409  diff=1.22417638
+      2024-12-31: Excel=+77.86243114  AKShare=+80.91614570  diff=3.05371456
+      2024-09-30: Excel=+70.58231594  AKShare=+71.92787185  diff=1.34555592
+  [现金流量表] 净利润-现金流量表 -> NETPROFIT  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=+96.11027241  AKShare=+96.83537766  diff=0.72510525
+      2024-06-30: Excel=+14.28846940  AKShare=+14.48819185  diff=0.19972245
+  [现金流量表] 资产减值准备 -> ASSET_IMPAIRMENT  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=+2.92861640  AKShare=+2.76392654  diff=0.16468986
+      2024-06-30: Excel=-0.10959713  AKShare=+0.11184019  diff=0.22143732
+  [现金流量表] 固定资产和投资性房地产折旧 -> FA_IR_DEPR  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=+47.21373550  AKShare=+46.93851936  diff=0.27521614
+      2024-06-30: Excel=+23.72350258  AKShare=+23.51931548  diff=0.20418710
+  [现金流量表] 无形资产摊销 -> IA_AMORTIZE  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=+0.56389729  AKShare=+0.55332772  diff=0.01056957
+      2024-06-30: Excel=+0.25542132  AKShare=+0.27305123  diff=0.01762991
+  [现金流量表] 长期待摊费用摊销 -> LPE_AMORTIZE  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=+0.72175124  AKShare=+0.73974558  diff=0.01799434
+      2024-06-30: Excel=+0.31948222  AKShare=+0.32813466  diff=0.00865245
+  [现金流量表] 处置固定资产、无形资产和其他长期资产的损失 -> DISPOSAL_LONGASSET_LOSS  (17/20 matched)
+      mismatch dates: 2016-12-31, 2017-06-30, 2024-12-31
+      2024-12-31: Excel=+7.52303553  AKShare=+7.52313936  diff=0.00010382
+      2017-06-30: Excel=+2.22125187  AKShare=+2.13029160  diff=0.09096027
+      2016-12-31: Excel=+0.99736221  AKShare=+0.02835981  diff=0.96900241
+  [现金流量表] 固定资产报废损失 -> FA_SCRAP_LOSS  (16/19 matched)
+      mismatch dates: 2016-12-31, 2017-06-30, 2024-12-31
+      2024-12-31: Excel=+2.56634691  AKShare=+2.56605376  diff=0.00029314
+      2017-06-30: Excel=+0.00000000  AKShare=+0.09096027  diff=0.09096027
+      2016-12-31: Excel=+0.00000000  AKShare=+0.96900241  diff=0.96900241
+  [现金流量表] 公允价值变动损失 -> FAIRVALUE_CHANGE_LOSS  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=+2.59447775  AKShare=+2.30461228  diff=0.28986547
+      2024-06-30: Excel=+1.21694761  AKShare=+1.21353475  diff=0.00341286
+  [现金流量表] 财务费用 -> FINANCE_EXPENSE  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=+10.97633121  AKShare=+11.04235816  diff=0.06602695
+      2024-06-30: Excel=+6.12273978  AKShare=+6.15651255  diff=0.03377276
+  [现金流量表] 投资损失 -> INVEST_LOSS  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=+0.49743055  AKShare=+0.51027229  diff=0.01284174
+      2024-06-30: Excel=-0.83819208  AKShare=-0.84053599  diff=0.00234392
+  [现金流量表] 递延所得税 -> DEFER_TAX  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=-1.93105792  AKShare=-1.97195034  diff=0.04089243
+      2024-06-30: Excel=-0.32329099  AKShare=-0.35073586  diff=0.02744487
+  [现金流量表] 递延所得税资产减少 -> DT_ASSET_REDUCE  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=-0.08952211  AKShare=-0.12333217  diff=0.03381006
+      2024-06-30: Excel=-0.04232013  AKShare=-0.06649544  diff=0.02417530
+  [现金流量表] 递延所得税负债增加 -> DT_LIAB_ADD  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=-1.84153581  AKShare=-1.84861817  diff=0.00708237
+      2024-06-30: Excel=-0.28097086  AKShare=-0.28424042  diff=0.00326957
+  [现金流量表] 存货的减少 -> INVENTORY_REDUCE  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=+9.62129730  AKShare=+10.42414139  diff=0.80284409
+      2024-06-30: Excel=+13.90593645  AKShare=+14.00742482  diff=0.10148837
+  [现金流量表] 经营性应收项目的减少 -> OPERATE_RECE_REDUCE  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=+4.99257973  AKShare=+3.39676382  diff=1.59581591
+      2024-06-30: Excel=+5.47115266  AKShare=+4.49405163  diff=0.97710104
+  [现金流量表] 经营性应付项目的增加 -> OPERATE_PAYABLE_ADD  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=-0.20873554  AKShare=+0.01652236  diff=0.22525790
+      2024-06-30: Excel=-18.67181855  AKShare=-19.57241898  diff=0.90060043
+  [现金流量表] 间接法-经营活动产生的现金流量净额 -> NETCASH_OPERATENOTE  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=+195.86123379  AKShare=+196.06871065  diff=0.20747685
+      2024-06-30: Excel=+58.08982214  AKShare=+56.56129557  diff=1.52852657
+  [现金流量表] 现金的期末余额 -> END_CASH  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=+77.86243114  AKShare=+80.91614570  diff=3.05371456
+      2024-06-30: Excel=+57.12115250  AKShare=+58.53611895  diff=1.41496645
+  [现金流量表] 现金的期初余额 -> BEGIN_CASH  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=+61.24141385  AKShare=+64.72278709  diff=3.48137324
+      2024-06-30: Excel=+61.24141385  AKShare=+64.72278709  diff=3.48137324
+  [现金流量表] 间接法-现金及现金等价物的净增加额 -> CCE_ADDNOTE  (18/20 matched)
+      mismatch dates: 2024-06-30, 2024-12-31
+      2024-12-31: Excel=+16.62101729  AKShare=+16.19335861  diff=0.42765868
+      2024-06-30: Excel=-4.12026135  AKShare=-6.18666814  diff=2.06640679
+
+--- Zero-matched fields (5) ---
+  [利润表] 利息收入 -> INTEREST_INCOME  (0/29 matched)
+      2025-12-31: Excel=+0.24767285  AKShare=+0.37705188  diff=0.12937902
+      2025-09-30: Excel=+0.18168885  AKShare=+0.29037450  diff=0.10868565
+      2025-06-30: Excel=+0.15172173  AKShare=+0.23099844  diff=0.07927671
+  [利润表] (一) 基本每股收益 -> BASIC_EPS  (0/40 matched)
+      2025-12-31: Excel=+0.79450000  AKShare=+0.00000001  diff=0.79449999
+      2025-09-30: Excel=+0.79300000  AKShare=+0.00000001  diff=0.79299999
+      2025-06-30: Excel=+0.52520000  AKShare=+0.00000001  diff=0.52519999
+  [利润表] (二) 稀释每股收益 -> DILUTED_EPS  (0/40 matched)
+      2025-12-31: Excel=+0.78440000  AKShare=+0.00000001  diff=0.78439999
+      2025-09-30: Excel=+0.77150000  AKShare=+0.00000001  diff=0.77149999
+      2025-06-30: Excel=+0.51180000  AKShare=+0.00000001  diff=0.51179999
+  [资产负债表] 资产合计 -> TOTAL_ASSETS  (0/40 matched)
+      2025-12-31: Excel=+629.13228747  AKShare=+895.07573237  diff=265.94344490
+      2025-09-30: Excel=+669.70479112  AKShare=+922.75779615  diff=253.05300503
+      2025-06-30: Excel=+654.63261014  AKShare=+907.69164909  diff=253.05903896
+  [现金流量表] 投资性房地产折旧 -> OILGAS_BIOLOGY_DEPR  (0/20 matched)
+      2025-12-31: Excel=+0.00000000  AKShare=+47.41758207  diff=47.41758207
+      2025-06-30: Excel=+0.00000000  AKShare=+23.52992894  diff=23.52992894
+      2024-12-31: Excel=+0.00000000  AKShare=+46.93851936  diff=46.93851936
+
+--- Fields with no comparable data (32) ---
+  [利润表] 其他业务收入 -> OTHER_BUSINESS_INCOME
+  [利润表] 营业总收入其他项目 -> TOI_OTHER
+  [利润表] 其他业务成本 -> OTHER_BUSINESS_COST
+  [利润表] 信用减值损失 -> CREDIT_IMPAIRMENT_LOSS
+  [利润表] 营业利润其他项目 -> OPERATE_PROFIT_OTHER
+  [利润表] 影响净利润的其他项目 -> EFFECT_NETPROFIT_OTHER
+  [利润表] 净利润差额(合计平衡项目2) -> EFFECT_NETPROFIT_BALANCE
+  [利润表] 未确认投资损失 -> UNCONFIRM_INVEST_LOSS
+  [利润表] 被合并方在合并前实现利润 -> PRECOMBINE_PROFIT
+  [利润表] 净利润其他项目 -> NETPROFIT_OTHER
+  [利润表] 净利润差额(合计平衡项目) -> NETPROFIT_BALANCE
+  [现金流量表] 经营活动产生的现金流量净额其他项目 -> OPERATE_NETCASH_OTHER
+  [现金流量表] 减少质押和定期存款所收到的现金 -> REDUCE_PLEDGE_TIMEDEPOSITS
+  [现金流量表] 增加质押和定期存款所支付的现金 -> ADD_PLEDGE_TIMEDEPOSITS
+  [现金流量表] 投资活动产生的现金流量净额其他项目 -> INVEST_NETCASH_OTHER
+  [现金流量表] 筹资活动现金流入其他项目 -> FINANCE_INFLOW_OTHER
+  [现金流量表] 购买子公司少数股权而支付的现金 -> BUY_SUBSIDIARY_EQUITY
+  [现金流量表] 其中：子公司减资支付给少数股东的现金 -> SUBSIDIARY_REDUCE_CASH
+  [现金流量表] 筹资活动产生的现金流量净额其他项目 -> FINANCE_NETCASH_OTHER
+  [现金流量表] 现金及现金等价物净增加额其他项目 -> CCE_ADD_OTHER
+  [现金流量表] 期末现金及现金等价物余额其他项目 -> END_CCE_OTHER
+  [现金流量表] 固定资产折旧、油气资产折耗、生产性生物资产折旧 -> IR_DEPR
+  [现金流量表] 递延收益摊销 -> DEFER_INCOME_AMORTIZE
+  [现金流量表] 待摊费用的减少 -> PREPAID_EXPENSE_REDUCE
+  [现金流量表] 预提费用的增加 -> ACCRUED_EXPENSE_ADD
+  [现金流量表] 预计负债的增加 -> PREDICT_LIAB_ADD
+  [现金流量表] 债务转为资本 -> DEBT_TRANSFER_CAPITAL
+  [现金流量表] 一年内到期的可转换公司债券 -> CONVERT_BOND_1YEAR
+  [现金流量表] 融资租入固定资产 -> FINLEASE_OBTAIN_FA
+  [现金流量表] 不涉及现金收支的投资和筹资活动金额其他项目 -> UNINVOLVE_INVESTFIN_OTHER
+  [现金流量表] 现金等价物的期末余额 -> END_CASH_EQUIVALENTS
+  [现金流量表] 现金等价物的期初余额 -> BEGIN_CASH_EQUIVALENTS
+
+======================================================================
+Unmapped Excel fields: 125 / 351
+======================================================================
+  [利润表] 资产减值损失(新)
+  [利润表] 信用减值损失(新)
+  [利润表] 毛利
+  [利润表] 毛利率
+  [利润表] 核心利润
+  [利润表] 核心利润率
+  [利润表] 经营活动现金流量净额
+  [利润表] 利润保障倍数
+  [利润表] 临时比较参数
+  [资产负债表] 结算备付金
+  [资产负债表] 融出资金
+  [资产负债表] 拆出资金
+  [资产负债表] 交易性金融资产
+  [资产负债表] 以公允价值计量且其变动计入当期损益的金融资产
+  [资产负债表] 其中:交易性金融资产
+  [资产负债表] 其中:指定以公允价值计量且其变动计入当期损益的金融资产
+  [资产负债表] 衍生金融资产
+  [资产负债表] 应收款项融资
+  [资产负债表] 应收保费
+  [资产负债表] 应收分保账款
+  [资产负债表] 应收分保合同准备金
+  [资产负债表] 应收出口退税
+  [资产负债表] 应收补贴款
+  [资产负债表] 内部应收款
+  [资产负债表] 买入返售金融资产
+  [资产负债表] 以摊余成本计量的金融资产
+  [资产负债表] 以公允价值计量且其变动计入其他综合收益的金融资产
+  [资产负债表] 划分为持有待售的资产
+  [资产负债表] 一年内到期的非流动资产
+  [资产负债表] 代理业务资产
+  [资产负债表] 流动资产其他项目
+  [资产负债表] 流动资产平衡项目
+  [资产负债表] 发放贷款及垫款
+  [资产负债表] 债权投资
+  [资产负债表] 其他债权投资
+  [资产负债表] 以摊余成本计量的金融资产(非流动)
+  [资产负债表] 以公允价值计量且其变动计入其他综合收益的金融资产(非流动)
+  [资产负债表] 可供出售金融资产
+  [资产负债表] 持有至到期投资
+  [资产负债表] 长期应收款
+  [资产负债表] 投资性房地产
+  [资产负债表] 工程物资
+  [资产负债表] 其他权益工具投资
+  [资产负债表] 其他非流动金融资产
+  [资产负债表] 固定资产清理
+  [资产负债表] 油气资产
+  [资产负债表] 非流动资产平衡项目
+  [资产负债表] 非流动资产其他项目
+  [资产负债表] 资产其他项目
+  [资产负债表] 资产平衡项目
+  [资产负债表] 向中央银行借款
+  [资产负债表] 吸收存款及同业存放
+  [资产负债表] 拆入资金
+  [资产负债表] 交易性金融负债
+  [资产负债表] 以公允价值计量且其变动计入当期损益的金融负债
+  [资产负债表] 其中:交易性金融负债
+  [资产负债表] 其中:指定以公允价值计量且其变动计入当期损益的金融负债
+  [资产负债表] 衍生金融负债
+  [资产负债表] 卖出回购金融资产款
+  [资产负债表] 应付手续费及佣金
+  [资产负债表] 应付分保账款
+  [资产负债表] 内部应付款
+  [资产负债表] 预计流动负债
+  [资产负债表] 保险合同准备金
+  [资产负债表] 代理买卖证券款
+  [资产负债表] 代理承销证券款
+  [资产负债表] 一年内的递延收益
+  [资产负债表] 以摊余成本计量的金融负债
+  [资产负债表] 应付短期债券
+  [资产负债表] 划分为持有待售的负债
+  [资产负债表] 一年内到期的非流动负债
+  [资产负债表] 代理业务负债
+  [资产负债表] 流动负债其他项目
+  [资产负债表] 流动负债平衡项目
+  [资产负债表] 以摊余成本计量的金融负债(非流动)
+  [资产负债表] 其中:优先股(应付债券)
+  [资产负债表] 其中:永续债(应付债券)
+  [资产负债表] 非流动负债其他项目
+  [资产负债表] 非流动负债平衡项目
+  [资产负债表] 负债其他项目
+  [资产负债表] 负债平衡项目
+  [资产负债表] 其他权益工具
+  [资产负债表] 其中:优先股(其他权益工具)
+  [资产负债表] 其中:永续债(其他权益工具)
+  [资产负债表] 其中:其他(其他权益工具)
+  [资产负债表] 专项储备
+  [资产负债表] 一般风险准备
+  [资产负债表] 未确定的投资损失
+  [资产负债表] 拟分配现金股利
+  [资产负债表] 外币报表折算差额
+  [资产负债表] 归属于母公司股东权益其他项目
+  [资产负债表] 归属于母公司股东权益平衡项目
+  [资产负债表] 股东权益其他项目
+  [资产负债表] 股权权益平衡项目
+  [资产负债表] 负债和股东权益其他项目
+  [资产负债表] 负债及股东权益平衡项目
+  [资产负债表] 金融资产
+  [资产负债表] 经营资产合计
+  [资产负债表] 营运资本：
+  [资产负债表] 营运资产小计
+  [资产负债表] 营运负债小计
+  [资产负债表] 长期经营资产
+  [资产负债表] 资本总额
+  [资产负债表] 有息债务合计
+  [资产负债表] 短期债务
+  [资产负债表] 长期债务
+  [资产负债表] 所有者权益
+  [资产负债表] 资产-资本（验证是否平衡）
+  [现金流量表] 客户存款和同业存放款项净增加额
+  [现金流量表] 向中央银行借款净增加额
+  [现金流量表] 向其他金融机构拆入资金净增加额
+  [现金流量表] 收到原保险合同保费取得的现金
+  [现金流量表] 收到再保险业务现金净额
+  [现金流量表] 保户储金及投资款净增加额
+  [现金流量表] 处置交易性金融资产净增加额
+  [现金流量表] 收取利息、手续费及佣金的现金
+  [现金流量表] 拆入资金净增加额
+  [现金流量表] 发放贷款及垫款的净减少额
+  [现金流量表] 回购业务资金净增加额
+  [现金流量表] 客户贷款及垫款净增加额
+  [现金流量表] 存放中央银行和同业款项净增加额
+  [现金流量表] 支付原保险合同赔付款项的现金
+  [现金流量表] 支付利息、手续费及佣金的现金
+  [现金流量表] 支付保单红利的现金
+  [现金流量表] 信用减值损失
