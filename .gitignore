@@ -17,3 +17,6 @@ streamlit.log
 # OS
 .DS_Store
 Thumbs.db
+
+# Runtime logs (keep directory, exclude log files)
+logs/*.log
