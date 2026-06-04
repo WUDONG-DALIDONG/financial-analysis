@@ -6,6 +6,7 @@ import pandas as pd
 from config import VALUE_FORMAT
 from views.metrics import render_metrics_table as _render_metrics
 from views.colors import get_period_color
+from views.charts import render_charts as _render_charts
 
 
 _HIGHLIGHT_FIELDS = (
@@ -177,3 +178,4 @@ def render_tables(
                 report_dates=report_dates,
                 quarter_filters=quarter_filters,
             )
+            _render_charts(data_dict, metrics, report_dates, quarter_filters)
