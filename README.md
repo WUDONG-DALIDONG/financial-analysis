@@ -24,76 +24,37 @@ pip install -r requirements.txt
 
 # 3. 启动
 cd /home/dalidong/financial_analysis
-./scripts/fa start
-then open: http://localhost:8501
+streamlit run app.py --server.port 8501
+# 或
+fa start
 ```
 
-## 双端口架构
-
-| 端口 | 分支 | 用途 | 自动刷新 |
-|------|------|------|---------|
-| 8501 | main | **稳定服务**（日常使用） | ❌ 否 |
-| 8502 | modify_temp | **开发预览**（修改代码后自动刷新） | ✅ 是 |
-
-两个工作目录通过 Git Worktree 隔离，共享同一个 `.git` 仓库。
+访问 http://localhost:8501
 
 ## 命令速查
 
 ```bash
-# 仪表盘
 cd /home/dalidong/financial_analysis
-./scripts/fa help
-./scripts/fa status
-
-# 启动/停止
-./scripts/fa start       # 启动全部
-./scripts/fa start stable # 仅启动 8501
-./scripts/fa start dev    # 仅启动 8502
-./scripts/fa stop        # 停止全部
-
-# 查看日志
-./scripts/fa logs          # 稳定版日志
-./scripts/fa logs dev      # 开发版日志
-
-# 一键发布（合并 modify_temp → main → 重建 dev → 重启双服务）
-./scripts/fa release
+./scripts/fa help        # 显示帮助
+./scripts/fa status      # 查看服务状态
+./scripts/fa start       # 启动服务 (8501)
+./scripts/fa stop        # 停止服务
+./scripts/fa logs        # 查看实时日志
 ```
 
 ## 开发工作流
 
 ```bash
-# 1. 在开发目录修改代码
-cd /home/dalidong/financial_analysis-dev/
-# ... 修改代码，保存后浏览器 localhost:8502 自动刷新 ...
-git add . && git commit -m "feat: xxx"
+cd /home/dalidong/financial_analysis
+# 修改代码...
+vim app.py
 
-# 2. 一键发布
-cd /home/dalidong/financial_analysis/
-./scripts/fa release
+# 提交
+git add . && git commit -m "feat: 新功能"
+git push origin main
 
-# 3. 继续在干净的 modify_temp 上开发下一个需求
-cd /home/dalidong/financial_analysis-dev/
-```
-
-## 目录结构
-
-```
-financial_analysis/
-├── app.py              # Streamlit 主入口
-├── requirements.txt    # 依赖清单
-├── scripts/
-│   ├── fa              # 统一命令入口
-│   └── _lib/           # 内部脚本库
-├── calculators/        # 指标计算模块
-├── data/               # 数据获取与缓存
-├── views/              # UI 渲染模块
-├── utils/              # 工具函数
-├── tests/              # 测试用例
-└── logs/               # 日志目录
-
-financial_analysis-dev/   # Git Worktree（modify_temp 分支）
-├── _PORT_MARKER          # 标识：此目录绑定 8502 端口
-└── (共享主仓库 .git)
+# 重启服务（代码修改后需要重启才能加载）
+./scripts/fa stop && ./scripts/fa start
 ```
 
 ## 技术栈
@@ -102,7 +63,6 @@ financial_analysis-dev/   # Git Worktree（modify_temp 分支）
 - Streamlit 1.58.0
 - AKShare 1.18.64
 - Pandas / NumPy
-- Plotly（预留，后续添加图表）
 
 ## License
 
